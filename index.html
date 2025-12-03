@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Progress Card</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="app.js"></script>
+    <style>
+        .result-box {
+            background: #f4faff;
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid #cfe2ff;
+        }
+        h3 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body class="bg-light">
+<div class="container mt-5">
+    <h3 class="text-primary">Student Progress Card</h3>
+    <div class="card p-4 shadow-sm">
+        <div class="row g-3">
+            <div class="col-md-6">
+                <label class="form-label">Student Name</label>
+                <input type="text" id="stuName" class="form-control" placeholder="Enter student name">
+            </div>
+            <div class="col-md-6">
+                <label class="form-label">Age</label>
+                <input type="number" id="stuAge" class="form-control" placeholder="Enter age">
+            </div>
+            <div class="col-md-6">
+                <label class="form-label d-block">Gender</label>
+                <div class="form-check form-check-inline">
+                    <input type="radio" name="gender" value="male" class="form-check-input">
+                    <label class="form-check-label">Male</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input type="radio" name="gender" value="female" class="form-check-input">
+                    <label class="form-check-label">Female</label>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <label class="form-label">Class</label>
+                <select id="stuClass" class="form-select">
+                    <option>Class</option>
+                    <option value="i">i</option>
+                    <option value="ii">ii</option>
+                    <option value="iii">iii</option>
+                    <option value="iv">iv</option>
+                    <option value="v">v</option>
+                    <option value="vi">vi</option>
+                    <option value="vii">vii</option>
+                    <option value="viii">viii</option>
+                    <option value="ix">ix</option>
+                    <option value="x">x</option>
+                </select>
+            </div>
+            <div class="col-12">
+                <label class="form-label">School Name</label>
+                <input type="text" id="sclName" class="form-control" placeholder="Enter school name">
+            </div>
+            <hr>
+            <h5 class="text-secondary">Enter Subject Marks</h5>
+            <div class="row g-2">
+                <div class="col-4 col-md-2">
+                    <input type="number" id="Tel" class="form-control" placeholder="Telugu">
+                </div>
+                <div class="col-4 col-md-2">
+                    <input type="number" id="Hin" class="form-control" placeholder="Hindi">
+                </div>
+                <div class="col-4 col-md-2">
+                    <input type="number" id="Eng" class="form-control" placeholder="English">
+                </div>
+                <div class="col-4 col-md-2">
+                    <input type="number" id="Mat" class="form-control" placeholder="Maths">
+                </div>
+                <div class="col-4 col-md-2">
+                    <input type="number" id="Sci" class="form-control" placeholder="Science">
+                </div>
+                <div class="col-4 col-md-2">
+                    <input type="number" id="Soc" class="form-control" placeholder="Social">
+                </div>
+            </div>
+            <div class="mt-4">
+                <button class="btn btn-primary w-100" onclick="generateStudentProgressCard()">Generate Report</button>
+            </div>
+        </div>
+    </div>
+    <!-- RESULT SECTION -->
+    <div class="result-box mt-4 shadow-sm">
+        <h5 class="text-dark fw-bold mb-3">Progress Report</h5>
+        <p><strong>Name:</strong> <span id="d_name"></span></p>
+        <p><strong>Age:</strong> <span id="d_age"></span></p>
+        <p><strong>Class:</strong> <span id="d_class"></span></p>
+        <p><strong>School:</strong> <span id="d_sclName"></span></p>
+        <p><strong>Total Marks:</strong> <span id="d_total"></span></p>
+        <p><strong>Average:</strong> <span id="d_avg"></span></p>
+        <p><strong>Grade:</strong> <span id="d_grade"></span></p>
+    </div>
+</div>
+</body>
+</html>
